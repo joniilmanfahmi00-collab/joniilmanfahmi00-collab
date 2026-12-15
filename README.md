@@ -1,120 +1,34 @@
-# Hi, I'm Joni Ilman Pahmi 👋
-
-**Software Engineer · Business Engineer · Open-source Contributor**
-
-<img width="1254" height="1254" alt="Potret Reflektif di Tengah Rimbun Hijau" src="https://github.com/user-attachments/assets/add32373-8c85-43c7-a2db-10fb2ae0791e" />
-
-I'm a software engineer from Indonesia with a background in law and a passion for building practical, reliable, and maintainable technology.
-
-I started my programming journey as a self-taught developer in 2020. Since then, I've been working across backend development, web technologies, infrastructure, and business-oriented software solutions.
-
-I believe good engineering isn't about adding more features or using the latest technology. It's about understanding the problem, choosing the right tools, and delivering solutions that genuinely work.
-
-🌐 **Portfolio:** [joniilmanpahmi.online](https://joniilmanpahmi.online)
-
----
-
-## About Me
-
-- 💻 Software engineer focused on backend and web application development.
-- 🏗️ Interested in software architecture, system reliability, and business engineering.
-- 🌱 Exploring Go, AI agents, developer tooling, and open-source ecosystems.
-- 🤝 Contributing to open-source projects across different languages and frameworks.
-- 🎯 Building practical tools and technology for developers, businesses, and independent creators.
-
-## Tech Stack
-
-**Languages & Backend**
-
-- PHP
-- Go
-- JavaScript
-- TypeScript
-- SQL
-
-**Frameworks & Platforms**
-
-- Laravel
-- CodeIgniter
-- Vue.js
-- React
-- Astro
-- WordPress & WooCommerce
-
-**Databases & Infrastructure**
-
-- MySQL
-- Redis
-- SQLite
-- Cloudflare
-- Git & GitHub
-- Linux
-
-## Selected Projects
-
-### [Solid-Vue](https://solid-vue.tech)
-A minimalist Vue 3 + Vite framework designed to simplify modern web development for small and medium-sized businesses.
-
-### [Preneur.space](https://preneur.space)
-A digital initiative focused on WordPress, WooCommerce consulting, website reliability, and digital growth for small businesses.
-
-### Gath Agent (Unpublished)
-An experimental AI-powered research agent built with Go and Firebase Genkit, designed for trend discovery, research, analysis, and content proposal generation.
-
-### MuseSpark MCP
-An exploration of Model Context Protocol (MCP) integrations for WordPress and WooCommerce, connecting AI capabilities with practical business workflows.
-
----
-
-## Engineering Philosophy
-
-I value:
-
-- **Simplicity over unnecessary complexity.**
-- **Reliability over superficial features.**
-- **Maintainability over short-term shortcuts.**
-- **Practical solutions over technology hype.**
-- **Understanding the problem before writing code.**
-
-I enjoy exploring different ecosystems rather than limiting myself to a single programming language or framework.
-
-For me, good engineering is about solving problems, not defending a particular technology.
-
-## Open Source
-
-I'm interested in contributing to open-source projects across different ecosystems.
-
-My approach is technology-agnostic: I contribute wherever I can identify meaningful improvements, whether that's fixing bugs, improving developer experience, refining documentation, or making software more reliable.
-
-## Support My Work ❤️
-
-I enjoy building useful tools, contributing to open-source projects, and sharing knowledge with the developer community.
-
-If you find my work helpful or simply want to support my journey as an independent developer and open-source contributor, your support is greatly appreciated.
-
-Every contribution, big or small, helps me dedicate more time to building, maintaining, and improving open-source software.
-
-<p align="left">
-  <a href="https://github.com/sponsors/joniilmanfahmi00-collab">
-    <img src="https://img.shields.io/badge/GitHub_Sponsors-Support_my_work-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="GitHub Sponsors" />
-  </a>
-  <a href="https://ko-fi.com/joniilmanfahmi">
-    <img src="https://img.shields.io/badge/Ko--fi-Buy_me_a_coffee-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Support me on Ko-fi" />
-  </a>
-  <a href="https://tipmi.gg/mang_ilman15">
-    <img src="https://img.shields.io/badge/Tipmi.gg-Send_a_tip-635BFF?style=for-the-badge&logo=heart&logoColor=white" alt="Support me on Tipmi.gg" />
+<p>
+  <a href="https://joniilmanpahmi.online/">
+    <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-hero?username=joniilmanfahmi00-collab&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F270030929%3Fu%3De7aa743024051f6f3598421472e06e3ff1fe5400%26v%3D4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-hero?username=joniilmanfahmi00-collab&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F270030929%3Fu%3De7aa743024051f6f3598421472e06e3ff1fe5400%26v%3D4&amp;mode=light" alt="joniilmanfahmi00-collab — Architectural Blueprint CAD" width="100%"></picture>
   </a>
 </p>
 
-Thank you for supporting independent development and open-source software! ❤️
+<p>
+  <a href="https://joniilmanpahmi.online/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=joniilmanfahmi00-collab&amp;skin=blueprint-cad&amp;k=site&amp;i=0&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=joniilmanfahmi00-collab&amp;skin=blueprint-cad&amp;k=site&amp;i=0&amp;mode=light" alt="joniilmanpahmi.online" height="32"></picture></a>
+  <a href="https://github.com/joniilmanfahmi00-collab"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=joniilmanfahmi00-collab&amp;skin=blueprint-cad&amp;k=github&amp;i=1&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=joniilmanfahmi00-collab&amp;skin=blueprint-cad&amp;k=github&amp;i=1&amp;mode=light" alt="@joniilmanfahmi00-collab" height="32"></picture></a>
+  <a href="https://github.com/joniilmanfahmi00-collab/personal-website"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=joniilmanfahmi00-collab&amp;skin=blueprint-cad&amp;k=flagship&amp;i=2&amp;r=personal-website&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=joniilmanfahmi00-collab&amp;skin=blueprint-cad&amp;k=flagship&amp;i=2&amp;r=personal-website&amp;mode=light" alt="personal-website" height="32"></picture></a>
+  <a href="https://github.com/joniilmanfahmi00-collab?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=joniilmanfahmi00-collab&amp;skin=blueprint-cad&amp;k=repos&amp;i=3&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=joniilmanfahmi00-collab&amp;skin=blueprint-cad&amp;k=repos&amp;i=3&amp;mode=light" alt="Repositories" height="32"></picture></a>
+</p>
 
----
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=joniilmanfahmi00-collab&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=joniilmanfahmi00-collab&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=light" alt="Selected Repositories" width="100%"></picture>
+</p>
 
-## Let's Connect
+<p>
+  <a href="https://github.com/joniilmanfahmi00-collab/personal-website"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=joniilmanfahmi00-collab&amp;skin=blueprint-cad&amp;i=0&amp;r=personal-website&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=joniilmanfahmi00-collab&amp;skin=blueprint-cad&amp;i=0&amp;r=personal-website&amp;mode=light" alt="personal-website" width="49%"></picture></a>&nbsp;<a href="https://github.com/joniilmanfahmi00-collab/assembler"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=joniilmanfahmi00-collab&amp;skin=blueprint-cad&amp;i=1&amp;r=assembler&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=joniilmanfahmi00-collab&amp;skin=blueprint-cad&amp;i=1&amp;r=assembler&amp;mode=light" alt="assembler" width="49%"></picture></a>
+</p>
 
-- 🌐 Website: [joniilmanpahmi.online](https://joniilmanpahmi.online)
-- 💻 GitHub: [@joniilmanfahmi00-collab](https://github.com/joniilmanfahmi00-collab)
+<p>
+  <a href="https://github.com/joniilmanfahmi00-collab/filament"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=joniilmanfahmi00-collab&amp;skin=blueprint-cad&amp;i=2&amp;r=filament&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=joniilmanfahmi00-collab&amp;skin=blueprint-cad&amp;i=2&amp;r=filament&amp;mode=light" alt="filament" width="49%"></picture></a>&nbsp;<a href="https://github.com/joniilmanfahmi00-collab/rusted-os"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=joniilmanfahmi00-collab&amp;skin=blueprint-cad&amp;i=3&amp;r=rusted-os&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=joniilmanfahmi00-collab&amp;skin=blueprint-cad&amp;i=3&amp;r=rusted-os&amp;mode=light" alt="rusted-os" width="49%"></picture></a>
+</p>
 
----
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=joniilmanfahmi00-collab&amp;skin=blueprint-cad&amp;n=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=joniilmanfahmi00-collab&amp;skin=blueprint-cad&amp;n=2&amp;mode=light" alt="Contribution Activity" width="100%"></picture>
+</p>
 
-*Building useful things, one problem at a time.*
+<p>
+  <a href="https://github.com/joniilmanfahmi00-collab"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-activity?username=joniilmanfahmi00-collab&amp;skin=blueprint-cad&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-activity?username=joniilmanfahmi00-collab&amp;skin=blueprint-cad&amp;mode=light" alt="joniilmanfahmi00-collab's contribution space shooter" width="100%"></picture></a>
+</p>
+
+<sub>Architectural Blueprint CAD skin · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=joniilmanfahmi00-collab">GitSkins</a></sub>
